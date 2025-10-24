@@ -1,0 +1,155 @@
+.robot-container {
+  width: 600px;
+  height: 600px;
+  position: absolute;
+  left: calc(50% - 300px);
+  top: 200px;
+}
+
+.robot-face-shape {
+  box-sizing: border-box;
+  width: 600px;
+  height: 600px;
+  border: 20px solid #06b6e5;
+  border-radius: 90px;
+  padding: 30px 30px 20px 22px;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+
+.robot-eye-left {
+  position: relative;
+  top: 90px;
+  left: 110px;
+  width: 7rem;
+  height: 100px;
+  background-image: url('https://picsum.photos/seed/picsum/200/300');
+  border-radius: 25px / 50px;
+}
+
+.robot-eye-right {
+  position: absolute;
+  top: 200px;
+  right: 130px;
+  width: 20%;
+  height: 5%;
+  opacity: 0.3;
+  background: #06b6e5;
+}
+
+.robot-ear-left {
+  position: absolute;
+  top: 220px;
+  left: -130px;
+  width: 0px;
+  height: 0px;
+  border-right: 60px solid transparent;
+  border-top: 60px solid greenyellow;
+  border-left: 60px solid greenyellow;
+  border-bottom: 60px solid greenyellow;
+  border-top-left-radius: 60px;
+  border-top-right-radius: 60px;
+  border-bottom-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+}
+
+.robot-ear-right {
+  position: absolute;
+  top: 220px;
+  right: -130px;
+  width: 0px;
+  height: 0px;
+  border-right: 60px solid violet;
+  border-top: 60px solid violet;
+  border-left: 60px solid transparent;
+  border-bottom: 60px solid violet;
+  border-top-left-radius: 60px;
+  border-top-right-radius: 60px;
+  border-bottom-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+}
+
+.robot-nose {
+  position: relative;
+  top: 150px;
+  left: 220px;
+  text-align: center;
+  padding: 12px;
+  margin-bottom: 6px;
+  height: 10px;
+  width: 50px;
+  transform: rotate(90deg);
+}
+.robot-nose:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 51%;
+  background: orange;
+  transform: skew(0deg, 30deg);
+}
+
+.robot-nose:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 50%;
+  background: orange;
+  transform: skew(0deg, -30deg);
+}
+
+.robot-teeth {
+  position: relative;
+  top: 220px;
+  left: 120px;
+  display: grid;
+  width: 300px;
+  height: 120px;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 10px;
+  clip-path: ellipse(60% 30%);
+}
+
+.robot-tooth {
+  width: 100%;
+  height: 100%;
+  background: white;
+}
+
+.robot-hair-style {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -80px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.robot-hair-one,
+.robot-hair-two,
+.robot-hair-three {
+  width: 40px;
+  background: #06b6e5;
+}
+
+.robot-hair-one {
+  height: 30px;
+  background-color: green;
+}
+
+.robot-hair-two {
+  height: 45px;
+  background-color: goldenrod;
+}
+
+.robot-hair-three {
+  height: 60px;
+  background-color: deeppink;
+}
